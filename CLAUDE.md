@@ -88,6 +88,11 @@ QEC/
     │   │                        # fold/double, the folded code, the code-agnostic
     │   │                        # fold-and-double distance theorem, and its BB
     │   │                        # instance (BBCover: fold = push1, double = pull1)
+    │   ├── ColorSurface/        # Color codes on 3-colored triangulations of
+    │   │                        # closed surfaces: restriction to one color,
+    │   │                        # the two-color stabilizer criterion, distance
+    │   │                        # theorems, and Certificate/ (kernel-checked
+    │   │                        # cycle-search certificates on packed tables)
     │   └── Concatenation/       # CSS concatenation [[n₁n₂, k₂, ≥ d₁d₂]]
     ├── Geometry/            # Lattice-family-agnostic primitives:
     │                        # FinPeriodic, GridIndexing, CellComplexTypes
@@ -134,8 +139,8 @@ new concatenation instance needs no check beyond its inner and outer codes.
 
 ```
 Foundations  <  {Geometry, Framework.Core}  <  Framework.Symplectic
-            <  Framework.{Homological, Concatenation}  <  Framework.FoldDouble
-            <  Codes
+            <  Framework.{Homological, Concatenation}
+            <  Framework.{FoldDouble, ColorSurface}  <  Codes
 ```
 
 Top-level umbrella `.lean` files at the *sibling* level of each directory

@@ -14,6 +14,34 @@ See [RELEASING.md](RELEASING.md) for how to cut a release.
 
 ## [Unreleased]
 
+### Added
+
+- `Framework/ColorSurface`: color codes on 3-colored triangulations of closed
+  surfaces (`ColorTriangulation`). The restriction of a chain to one color and
+  the weight identity; a chain is a stabilizer iff two of its restrictions are
+  null-homologous (`boundaries_eq_resBoundaries_inf`); the distance as a
+  minimum over two colors (`hasCodeDistance_min`); the restricted-systole
+  bound; the closed formula when one color has only hexagonal faces
+  (`hasCodeDistance_of_hexagonal`).
+- `Framework/ColorSurface/Certificate`: kernel-checked distance certificates
+  (`lt_chainWeight_of_search`, `Tables.hasCodeDistance`): a search over the
+  short simple cycles of the restricted lattice, each settled by its odd
+  components or by nested odd cuts (`two_mul_le_fullWeight_of_cuts`), in the
+  regime `d - 2 < sys + 3`, or `d - 2 < sys + 5` without cycles of length four
+  (`Multigraph.four_lt_card_support`). Long searches are cut into parts
+  (`SearchData.dfsSub_of_children`). The search is ordered by a type that the
+  automorphisms preserve, so that each cycle is found from one rotation
+  (`exists_isAut_res_min`), and a symmetry that permutes the colors
+  (`IsAutPerm`, `ColorSymTables`) reduces the two color certificates to one
+  (`Tables.hasCodeDistance_of_colorSym`).
+  Further above the systole, for `d - 2 < sys + 12` in a bipartite restricted
+  lattice without cycles of length four, the restriction is a cycle and at
+  most one more short cycle, and two searches certify the bound
+  (`lt_chainWeight_of_search_rest`, `ColorTables.ValidRest`,
+  `Tables.hasCodeDistance_of_colorSym_rest`).
+- `Framework/ColorSurface/Rank`: the number of logical qubits of a color code
+  on a connected surface, `n - 2 (nv - 2)` (`finrank_H1_eq`).
+
 ## [0.2.0] — 2026-11-19
 
 The first versioned release. Changes are relative to the toolchain tag
