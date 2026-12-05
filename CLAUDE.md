@@ -91,8 +91,10 @@ QEC/
     │   ├── ColorSurface/        # Color codes on 3-colored triangulations of
     │   │                        # closed surfaces: restriction to one color,
     │   │                        # the two-color stabilizer criterion, distance
-    │   │                        # theorems, and Certificate/ (kernel-checked
-    │   │                        # cycle-search certificates on packed tables)
+    │   │                        # theorems, midpoint subdivision, and
+    │   │                        # Certificate/ (kernel-checked cycle-search
+    │   │                        # certificates on packed tables, which a
+    │   │                        # subdivision inherits from its tiling)
     │   └── Concatenation/       # CSS concatenation [[n₁n₂, k₂, ≥ d₁d₂]]
     ├── Geometry/            # Lattice-family-agnostic primitives:
     │                        # FinPeriodic, GridIndexing, CellComplexTypes
