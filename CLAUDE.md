@@ -55,7 +55,9 @@ build/MCP workflow. Volatile or topic-scoped knowledge lives elsewhere:
   — color codes on triangulated closed surfaces: how a distance certificate
   works, how it passes to a midpoint subdivision, and which declarations the
   downstream instances are assembled from (the certified semi-hyperbolic
-  codes live in a downstream repo, not here). Read before touching
+  codes live in the downstream repo
+  [hyperbolic-color-distance-lean](https://github.com/QECLean/hyperbolic-color-distance-lean),
+  not here). Read before touching
   `Framework/ColorSurface/Certificate/`: the kernel keeps every intermediate
   term of a `decide`, so a Boolean check must use a few big-number operations
   per step and small table blocks, and a check that reduces badly only fails
