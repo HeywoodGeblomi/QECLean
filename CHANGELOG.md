@@ -14,6 +14,18 @@ See [RELEASING.md](RELEASING.md) for how to cut a release.
 
 ## [Unreleased]
 
+### Added
+
+- `Framework/Enumerators/`: Shor–Laflamme weight enumerators `enumA`, `enumB`
+  of a `StabilizerGroup n`, for arbitrary `n`, `k`, `d`. Proves
+  `∑ A_j = 2^(n-k)` (`sum_enumA`), `A_j ≤ B_j` (`enumA_le_enumB`), distance in
+  terms of enumerators (`hasCodeDistance_iff_enumerators`), the quantum
+  MacWilliams identity (`macWilliams`), Rains' shadow nonnegativity
+  (`shadow_nonneg`, `slSh_nonneg`), and the agreement of the trace-form
+  enumerators of the code projector with the counts (`slA_codeProjector`,
+  `slB_codeProjector`). Adds a global `Fintype (NQubitPauliOperator n)`
+  instance (`Quantum.Enumerators.instFintypeNQubitPauliOperator`).
+
 ## [0.2.0] — 2026-11-19
 
 The first versioned release. Changes are relative to the toolchain tag

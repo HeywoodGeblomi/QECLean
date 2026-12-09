@@ -5,6 +5,7 @@ public import QEC.Stabilizer.Framework.Symplectic
 public import QEC.Stabilizer.Framework.Homological
 public import QEC.Stabilizer.Framework.Concatenation
 public import QEC.Stabilizer.Framework.FoldDouble
+public import QEC.Stabilizer.Framework.Enumerators
 
 /-!
 # Framework
@@ -20,4 +21,6 @@ The theory of stabilizer codes, independent of any particular code:
 - `Concatenation`: concatenation of CSS codes and its distance bound.
 - `FoldDouble`: qubit pairings, the folded code and the fold-and-double
   distance theorem.
+- `Enumerators`: Shor–Laflamme weight enumerators, the quantum MacWilliams
+  identity, shadow nonnegativity, and distance in terms of enumerators.
 -/

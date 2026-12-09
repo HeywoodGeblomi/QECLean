@@ -88,7 +88,10 @@ QEC/
     │   │                        # fold/double, the folded code, the code-agnostic
     │   │                        # fold-and-double distance theorem, and its BB
     │   │                        # instance (BBCover: fold = push1, double = pull1)
-    │   └── Concatenation/       # CSS concatenation [[n₁n₂, k₂, ≥ d₁d₂]]
+    │   ├── Concatenation/       # CSS concatenation [[n₁n₂, k₂, ≥ d₁d₂]]
+    │   └── Enumerators/         # Shor–Laflamme weight enumerators A_j, B_j,
+    │                            # quantum MacWilliams identity, shadow
+    │                            # nonnegativity, distance via enumerators
     ├── Geometry/            # Lattice-family-agnostic primitives:
     │                        # FinPeriodic, GridIndexing, CellComplexTypes
     └── Codes/               # Concrete codes, organized by family:
@@ -135,6 +138,7 @@ new concatenation instance needs no check beyond its inner and outer codes.
 ```
 Foundations  <  {Geometry, Framework.Core}  <  Framework.Symplectic
             <  Framework.{Homological, Concatenation}  <  Framework.FoldDouble
+            (Framework.Enumerators imports only Framework.{Core, Symplectic})
             <  Codes
 ```
 

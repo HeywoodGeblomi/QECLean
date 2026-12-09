@@ -52,7 +52,7 @@ QEC/
     ├── Foundations/    # Pauli groups + binary-symplectic algebra
     ├── Framework/      # Core (stabilizer / logical / CSS), Symplectic,
     │                   # Homological (incl. BB doubling), Concatenation,
-    │                   # FoldDouble
+    │                   # FoldDouble, Enumerators
     ├── Geometry/       # Lattice-family-agnostic primitives
     └── Codes/          # BivariateBicycle, Toric, RotatedSurface, Color,
                         # Iceberg, Repetition, Small, Concat
