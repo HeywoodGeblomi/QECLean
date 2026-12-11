@@ -16,6 +16,47 @@ See [RELEASING.md](RELEASING.md) for how to cut a release.
 
 ### Added
 
+- `Framework/ColorSurface`: color codes on 3-colored triangulations of closed
+  surfaces (`ColorTriangulation`). The restriction of a chain to one color and
+  the weight identity; a chain is a stabilizer iff two of its restrictions are
+  null-homologous (`boundaries_eq_resBoundaries_inf`); the distance as a
+  minimum over two colors (`hasCodeDistance_min`); the restricted-systole
+  bound; the closed formula when one color has only hexagonal faces
+  (`hasCodeDistance_of_hexagonal`).
+- `Framework/ColorSurface/Certificate`: kernel-checked distance certificates
+  (`lt_chainWeight_of_search`, `Tables.hasCodeDistance`): a search over the
+  short simple cycles of the restricted lattice, each settled by its odd
+  components or by nested odd cuts (`two_mul_le_fullWeight_of_cuts`), in the
+  regime `d - 2 < sys + 3`, or `d - 2 < sys + 5` without cycles of length four
+  (`Multigraph.four_lt_card_support`). Long searches are cut into parts
+  (`SearchData.dfsSub_of_children`). The search is ordered by a type that the
+  automorphisms preserve, so that each cycle is found from one rotation
+  (`exists_isAut_res_min`), and a symmetry that permutes the colors
+  (`IsAutPerm`, `ColorSymTables`) reduces the two color certificates to one
+  (`Tables.hasCodeDistance_of_colorSym`).
+  Further above the systole, for `d - 2 < sys + 12` in a bipartite restricted
+  lattice without cycles of length four, the restriction is a cycle and at
+  most one more short cycle, and two searches certify the bound
+  (`lt_chainWeight_of_search_rest`, `ColorTables.ValidRest`,
+  `Tables.hasCodeDistance_of_colorSym_rest`).
+- `Framework/ColorSurface/Rank`, `Connected`: the number of logical qubits of
+  a color code on a connected surface, `n - 2 (nv - 2)`, from a peeling order
+  on the vertices (`finrank_H1_eq`) or from connectivity alone
+  (`finrank_H1_eq_of_connected`).
+- `Framework/ColorSurface/Subdivision`: the midpoint subdivision of a colored
+  triangulation (`ColorTriangulation.Subdivision`). Signatures that detect the
+  homology of a restricted lattice do so in the subdivision
+  (`Subdivision.detects`), whose restricted lattices have no parallel edges
+  (`Subdivision.noPar`). On tables the subdivision is computed, not stored
+  (`Tables.subdivide`, `SideTables`), and the certificates of a triangulation
+  pass to it by theorems (`Tables.Good.subdivide`, `Tables.detects_subdivide`,
+  `SymTables.subdivide_valid`, `ColorSymTables.subdivide_valid`), so that a
+  fine-grained code is certified from the tables of its tiling. The
+  per-color certificate (`ColorTables`) names an edge of the restricted
+  lattice by its smaller triangle, finds the steps at a vertex by walking
+  around it (`Tables.starAdj`) and stores the search potentials on a ball
+  around the start only (`NearOK`); the tree–cotree certificate of the
+  tiling is `HomTables`.
 - `Framework/Enumerators/`: Shor–Laflamme weight enumerators `enumA`, `enumB`
   of a `StabilizerGroup n`, for arbitrary `n`, `k`, `d`. Proves
   `∑ A_j = 2^(n-k)` (`sum_enumA`), `A_j ≤ B_j` (`enumA_le_enumB`), distance in

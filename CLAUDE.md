@@ -51,6 +51,17 @@ build/MCP workflow. Volatile or topic-scoped knowledge lives elsewhere:
 - **[`QEC/Stabilizer/Codes/Color/README.md`](QEC/Stabilizer/Codes/Color/README.md)**
   — the triangular color-code family: interface, construction, and the shape
   of the distance proof.
+- **[`QEC/Stabilizer/Framework/ColorSurface/README.md`](QEC/Stabilizer/Framework/ColorSurface/README.md)**
+  — color codes on triangulated closed surfaces: how a distance certificate
+  works, how it passes to a midpoint subdivision, and which declarations the
+  downstream instances are assembled from (the certified semi-hyperbolic
+  codes live in the downstream repo
+  [hyperbolic-color-distance-lean](https://github.com/QECLean/hyperbolic-color-distance-lean),
+  not here). Read before touching
+  `Framework/ColorSurface/Certificate/`: the kernel keeps every intermediate
+  term of a `decide`, so a Boolean check must use a few big-number operations
+  per step and small table blocks, and a check that reduces badly only fails
+  downstream.
 
 ## Project tour
 
@@ -88,6 +99,13 @@ QEC/
     │   │                        # fold/double, the folded code, the code-agnostic
     │   │                        # fold-and-double distance theorem, and its BB
     │   │                        # instance (BBCover: fold = push1, double = pull1)
+    │   ├── ColorSurface/        # Color codes on 3-colored triangulations of
+    │   │                        # closed surfaces: restriction to one color,
+    │   │                        # the two-color stabilizer criterion, distance
+    │   │                        # theorems, midpoint subdivision, and
+    │   │                        # Certificate/ (kernel-checked cycle-search
+    │   │                        # certificates on packed tables, which a
+    │   │                        # subdivision inherits from its tiling)
     │   ├── Concatenation/       # CSS concatenation [[n₁n₂, k₂, ≥ d₁d₂]]
     │   └── Enumerators/         # Shor–Laflamme weight enumerators A_j, B_j,
     │                            # quantum MacWilliams identity, shadow
@@ -137,9 +155,9 @@ new concatenation instance needs no check beyond its inner and outer codes.
 
 ```
 Foundations  <  {Geometry, Framework.Core}  <  Framework.Symplectic
-            <  Framework.{Homological, Concatenation}  <  Framework.FoldDouble
+            <  Framework.{Homological, Concatenation}
+            <  Framework.{FoldDouble, ColorSurface}  <  Codes
             (Framework.Enumerators imports only Framework.{Core, Symplectic})
-            <  Codes
 ```
 
 Top-level umbrella `.lean` files at the *sibling* level of each directory
