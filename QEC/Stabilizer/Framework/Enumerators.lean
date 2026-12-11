@@ -6,6 +6,7 @@ public import QEC.Stabilizer.Framework.Enumerators.Bridge
 public import QEC.Stabilizer.Framework.Enumerators.Projector
 public import QEC.Stabilizer.Framework.Enumerators.MacWilliams
 public import QEC.Stabilizer.Framework.Enumerators.Shadow
+public import QEC.Stabilizer.Framework.Enumerators.Bounds
 
 /-!
 # Enumerators
@@ -21,4 +22,5 @@ Shor–Laflamme weight enumerators of stabilizer codes, for arbitrary `n`, `k`, 
   agreement with the counting form.
 - `MacWilliams`: the quantum MacWilliams identity `B = (2^k / 2^n) M A`.
 - `Shadow`: Rains' shadow enumerator and its nonnegativity.
+- `Bounds`: nonexistence from the enumerators: no `[[4, 1, 3]]` code.
 -/

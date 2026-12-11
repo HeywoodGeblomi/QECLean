@@ -109,7 +109,8 @@ QEC/
     │   ├── Concatenation/       # CSS concatenation [[n₁n₂, k₂, ≥ d₁d₂]]
     │   └── Enumerators/         # Shor–Laflamme weight enumerators A_j, B_j,
     │                            # quantum MacWilliams identity, shadow
-    │                            # nonnegativity, distance via enumerators
+    │                            # nonnegativity, distance via enumerators,
+    │                            # Bounds (no [[4,1,3]] code)
     ├── Geometry/            # Lattice-family-agnostic primitives:
     │                        # FinPeriodic, GridIndexing, CellComplexTypes
     └── Codes/               # Concrete codes, organized by family:

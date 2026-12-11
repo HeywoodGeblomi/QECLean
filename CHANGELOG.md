@@ -66,6 +66,13 @@ See [RELEASING.md](RELEASING.md) for how to cut a release.
   enumerators of the code projector with the counts (`slA_codeProjector`,
   `slB_codeProjector`). Adds a global `Fintype (NQubitPauliOperator n)`
   instance (`Quantum.Enumerators.instFintypeNQubitPauliOperator`).
+- `Framework/Enumerators/Bounds`: nonexistence from the enumerators. Every
+  `[[4, 1]]` stabilizer code has distance at most 2
+  (`hasCodeDistance_le_two_of_four_one`), so there is no `[[4, 1, 3]]` code
+  (`not_hasCodeDistance_four_one_three`, `IsEmpty (StabilizerCodeWithDistance
+  4 1 3)`, `isEmpty_stabilizerCodeWithDistance_four_one`), from `A_0 = 1`,
+  `∑ A_j = 8`, the MacWilliams identity at `i = 1, 2` and `A_j = B_j` for
+  `j < d`, by linear arithmetic in the kernel.
 
 ## [0.2.0] — 2026-11-19
 
